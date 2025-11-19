@@ -1,0 +1,176 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: white;
+    list-style: none;
+}
+
+/* CLASES */
+
+.Navegador{
+    background-color: rgb(31, 31, 32);
+    display: flex;
+    justify-content: center;
+}
+
+.Lista{
+    background-color: rgb(31, 31, 32);
+    margin-left: 150px;
+}
+
+.Caja{
+    border-style: solid;
+    border-radius: 5px;
+    border-color: rgba(0, 200, 255, 0.583);
+    box-shadow: 0 0 12px rgba(0, 200, 255, 0.875);
+    background-color: rgb(31, 31, 32);
+    margin-top: 25px;
+    margin-left: 7.5%;
+    width: 85%;
+}
+
+.Sobremi{
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.Softwares{
+    background-color: rgb(31, 31, 32);
+    display: flex;
+    margin-left: 30%;
+    margin-bottom: 30px;
+}
+
+.Imagenes{
+    background-color: rgb(31, 31, 32);
+    margin-left: 170px;
+}
+
+.Imagenes2{
+    background-color: rgb(31, 31, 32);
+    margin-left: 150px;
+}
+
+.Proj{
+    width: 35%;
+    margin-left: 10px;
+    border-radius: 20px;
+}
+
+.Projdia{
+    width: 17%;
+    margin-left: 10px;
+    border-radius: 20px;
+}
+
+.Projnoche{
+    width: 350px;
+    margin-left: 10px;
+    border-radius: 20px;
+}
+
+.Apps{
+    padding-left: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.Contacto{
+    background-color: rgb(31, 31, 32);
+    margin-left: 250px;
+}
+
+.Azul{
+    border-left: 3px solid rgb(90, 191, 222);
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.Enlace{
+    color: rgb(90, 191, 222);
+    text-decoration: none;
+}
+
+/* NAVEGADOR */
+
+nav{
+    border-style: solid;
+    border-color: rgba(0, 200, 255, 0.583);
+    box-shadow: 0 0 12px rgba(0, 200, 255, 0.583);
+    background-color: rgb(31, 31, 32);
+    border-radius: 15px;
+    width: 50%;
+    margin-left: 25%;
+    margin-bottom: 40px;
+}
+
+a{
+    background-color: rgb(31, 31, 32);
+    color: rgb(221, 221, 221);
+    text-decoration: none;
+}
+
+/* HEADER */
+
+h1, h2{
+    color: rgb(90, 191, 222);
+    background-color: rgb(31, 31, 32);
+    padding-left: 10px;
+    text-align: center;
+}
+
+h3{
+    color: rgb(90, 191, 222);
+    background-color: rgb(31, 31, 32);
+    padding-left: 30px;
+    font-size: 25px;
+}
+
+p{
+    color: rgb(243, 243, 243);
+    background-color: rgb(31, 31, 32);
+    padding-left: 10px;
+}
+
+/* SOFTWARES */
+
+li{
+    background-color: rgb(31, 31, 32);
+}
+
+img{
+    background-color: rgb(31, 31, 32);
+    width: 70px;
+    border-radius: 10px;
+}
+
+/* PROYECTOS */
+
+h4{
+    background-color: rgb(31, 31, 32);
+    color: rgb(90, 191, 222);;
+    padding-left: 10px;
+    padding-top: 15px;
+    margin-bottom: 5px;
+}
+
+article{
+    background-color: rgb(31, 31, 32);
+}
+
+/* EDUCACION */
+
+h5{
+    background-color: rgb(31, 31, 32);
+    color: rgb(90, 191, 222);
+    padding-left: 10px;
+    margin-bottom: 5px;
+}
+
+h6{
+    background-color: rgb(31, 31, 32);
+    color: rgb(90, 191, 222);
+    padding-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
